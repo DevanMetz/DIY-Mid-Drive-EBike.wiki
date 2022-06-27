@@ -26,3 +26,6 @@ This video by Tom Stanton helped me a lot while designing this bike.
 The pulley, motor mounts, and battery box were designed in fusion 360 and 3D printed in PETG with very high infill.
 ![](https://github.com/DevanMetz/DIY-Mid-Drive-EBike/blob/main/Pictures/CAD_Assembly.jpg?raw=true)
 I made some careful measurements of the bike frame and designed the parts around it.
+### Speedometer?
+I created a speedometer with an ESP 32 OLED dev board.
+![](https://github.com/DevanMetz/DIY-Mid-Drive-EBike/blob/main/Pictures/ESP32_Dash_Example.jpg?raw=true)
