@@ -27,5 +27,5 @@ The pulley, motor mounts, and battery box were designed in fusion 360 and 3D pri
 ![](https://github.com/DevanMetz/DIY-Mid-Drive-EBike/blob/main/Pictures/CAD_Assembly.jpg?raw=true)
 I made some careful measurements of the bike frame and designed the parts around it.
 ### Speedometer?
-I created a speedometer with an ESP 32 OLED dev board. The ESP32 communicates with the motor controller and calculates the speed, and displays some important metrics like power usage, battery voltage, and odometer. The ESP32 was programmed with Arduino code.
+I created a speedometer with an ESP 32 OLED dev board. The ESP32 communicates with the motor controller and calculates the speed, and displays some important metrics like power usage, battery voltage, and odometer. The ESP32 was programmed with Arduino code. This will also be used to control some LED light strips mounted to the seat stays.
 ![](https://github.com/DevanMetz/DIY-Mid-Drive-EBike/blob/main/Pictures/ESP32_Dash_Example.jpg?raw=true)
