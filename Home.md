@@ -21,3 +21,4 @@ Motor Pulley: HTD 5M 20T 10mm bore, 15mm width
 You may be asking, why in the world anyone would design an EBike like this. Well I can explain. It all started with a desire to convert my Diamondback Edgewood bike into an EBike. For some reason I am obsessed with doing DIY projects with the lowest possible budget. I started looking and thinking about the cheapest possible way to convert my bike. I considered just buying a simple 750 watt hub motor conversion kit with a 48V 10Ah battery, this is what any sane person should do. However I wanted more, I wanted something custom and unique with less limitations. I started looking for other options.
 ### Main Inspiration
 [Tom Stanton "Building an Electric Bike"](https://www.youtube.com/watch?v=1pm1RtCuE3A)
+This video by Tom Stanton helped me a lot while designing this bike.
