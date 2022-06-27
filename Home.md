@@ -1,7 +1,7 @@
 # Devan Metz DIY Mid Drive EBike
 I will be updating this repository with design files and updates for my DIY EBike
 
-
+![](https://github.com/DevanMetz/DIY-Mid-Drive-EBike/blob/main/Pictures/Full_Bike_Side.jpg?raw=true)
 
 ## Parts list
 Motor: [TMotor U13 100KV](https://store.tmotor.com/goods.php?id=333)
