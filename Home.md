@@ -22,3 +22,6 @@ You may be asking, why in the world anyone would design an EBike like this. Well
 ### Main Inspiration
 [Tom Stanton "Building an Electric Bike"](https://www.youtube.com/watch?v=1pm1RtCuE3A)
 This video by Tom Stanton helped me a lot while designing this bike.
+### CAD
+The pulley, motor mounts, and battery box were designed in fusion 360 and 3D printed in PETG with very high infill.
+![](https://github.com/DevanMetz/DIY-Mid-Drive-EBike/blob/main/Pictures/CAD_Assembly.jpg?raw=true)
