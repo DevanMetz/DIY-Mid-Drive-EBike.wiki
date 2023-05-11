@@ -6,9 +6,9 @@ I will be updating this repository with design files and updates for my DIY EBik
 ## Parts list
 Motor: [TMotor U13 100KV](https://store.tmotor.com/goods.php?id=333)
 
-Motor Controller: [FSESC 6.6 based on VESC 6](https://flipsky.net/products/fs-esc-6-6)
+Motor Controller: [Generic 48V-72V 1000W Ebike Motor Controller ~$30](https://www.amazon.com/dp/B09ZKWG9WM)
 
-Battery: [4x 3s 5200mAh LiPo Batteries](https://www.amazon.com/5200mAh-Battery-Connector-Airplane-Helicopter/dp/B07L6221YZ)
+Battery: [6x 3s 5200mAh LiPo Batteries](https://www.amazon.com/5200mAh-Battery-Connector-Airplane-Helicopter/dp/B07L6221YZ)
 
 Throttle: [Generic Resistive Thumb Throttle](https://www.amazon.com/gp/product/B08CGC96X2)
 
